@@ -5,6 +5,12 @@
       "label": "2026-11-29（日）",
       "items": [
         {
+          "category": "X",
+          "bot": "X Researcher",
+          "title": "X 早報",
+          "href": "https://penguin-yeh.github.io/x-trends/?v=20261129"
+        },
+        {
           "category": "保養",
           "bot": "保養小助手",
           "title": "12/12 微針術前術後恢復清單",
