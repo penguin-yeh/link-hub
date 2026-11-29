@@ -1,20 +1,38 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28T17:35:02+08:00",
-  "slot": "evening",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T08:58:17+08:00",
+  "slot": "morning",
   "card": {
-    "theme": "evening",
-    "header_small": "Apple 小秘書 · 11/28 (六) 晚上",
-    "headline": "週六傍晚好，放鬆一下 🌙",
-    "sub": "今天沒有到期的提醒 · 今晚只有一件事要記得",
+    "header_small": "Apple 小秘書 · 11/29 (日)",
+    "headline": "週日早安，輕鬆過一天 ☀️",
+    "sub": "今天沒有行程 · 沒有到期提醒",
     "sections": [
       {
-        "label": "今晚的行程",
+        "label": "今天先做",
         "rows": [
           {
-            "tag": "整天",
-            "text": "💊 晚上的私人提醒",
-            "color": "#FF7BA9"
+            "text": "整理房間!! 把每個東西放好位置（週日正好）",
+            "color": "#E5487B"
+          },
+          {
+            "text": "買牙刷＋牙膏＋收納用品（小雜事一次清三件）",
+            "color": "#2BB673"
+          },
+          {
+            "text": "LeetCode 做一題 Easy（今日加碼）",
+            "color": "#EF6C3A"
+          }
+        ],
+        "style": "numbered"
+      },
+      {
+        "label": "今天的行程",
+        "rows": [
+          {
+            "tag": "11/29 (日)",
+            "text": "無行程",
+            "muted": true,
+            "color": "#C9CDD3"
           }
         ],
         "style": "dot"
@@ -24,67 +42,71 @@
         "rows": [
           {
             "text": "記錄生活🌱",
-            "color": "#4ADE80"
+            "color": "#2BB673"
           },
           {
             "text": "看看精油",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           },
           {
             "text": "多練練車 / 看看路上的車 / 開車規則",
-            "color": "#FFB86B"
+            "color": "#F28C28"
           },
           {
             "text": "整理房間!! 把每個東西放好位置",
-            "color": "#FF7BA9"
+            "color": "#E5487B"
           },
           {
             "text": "買肌酸",
-            "color": "#5FD3F3"
+            "color": "#20A4C8"
           },
           {
             "text": "測試 Grok Bot 連結 Tailscale",
-            "color": "#8B9BFF"
+            "color": "#5B6CF0"
           },
           {
-            "text": "買牙刷 / 牙膏收納用品",
-            "color": "#FF9F6B"
+            "text": "買牙刷／牙膏收納用品",
+            "color": "#EF6C3A"
           },
           {
             "text": "買牙膏",
-            "color": "#4ADE80"
+            "color": "#2BB673"
           },
           {
             "text": "買牙刷",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "睡前清單",
+        "label": "今日小任務 🎲",
         "rows": [
           {
-            "text": "伸展拉筋 🙆",
-            "color": "#4ADE80"
-          },
-          {
-            "text": "冥想 🧘",
-            "color": "#C49BFF"
-          },
-          {
-            "text": "Daily Recap",
-            "color": "#5FD3F3"
+            "text": "今天用手寫一段話 ✍️（隨手寫寫今天的心情就好）",
+            "color": "#F28C28"
           }
         ],
-        "style": "numbered"
+        "style": "dot"
+      },
+      {
+        "label": "今日加碼 💪",
+        "rows": [
+          {
+            "text": "穿搭 打扮有的沒的 ✨：用現有衣服試一套三層洋蔥式穿搭，拍照記下來｜ELLE《不顯臃腫的4大洋蔥式穿搭公式》",
+            "color": "#E5487B"
+          },
+          {
+            "text": "LeetCode 刷刷 📍：做一題 Easy 的 Two Pointers（125. Valid Palindrome）｜B站《小白都能聽懂的算法課 LC125 驗證回文串》",
+            "color": "#EF6C3A"
+          }
+        ],
+        "style": "dot"
       }
     ],
     "notes": [
-      "今天的小任務：走路時注意 5 種不同顏色的東西 🎨，出門散步順手玩",
-      "今日加碼：探索沒去過的地方🌄＋多聽聽英文 🩵，邊走邊聽剛好",
-      "💊 晚上的私人提醒",
-      "週末好好休息，早點睡 😴"
+      "週日不用排滿，做完一兩件就很棒 💪",
+      "備忘錄最近沒有新的時效待辦"
     ]
   }
 }
