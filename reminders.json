@@ -1,20 +1,56 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T17:32:41+08:00",
-  "slot": "evening",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T09:01:54+08:00",
+  "slot": "morning",
   "card": {
-    "theme": "evening",
-    "header_small": "Apple 小秘書 · 11/29 (日) 晚上",
-    "headline": "週日晚上好 🌙",
-    "sub": "今天沒有到期的事，輕鬆收尾就好",
+    "header_small": "Apple 小秘書 · 11/30 (一)",
+    "headline": "週一早安，新的一週開始 ☀️",
+    "sub": "今天沒有行程 · 3 件今天到期",
     "sections": [
       {
-        "label": "今天還沒完成",
+        "label": "今天先做",
         "rows": [
           {
-            "text": "今天沒有到期項目 🎉",
+            "text": "CS:APP Lecture 6 🏖️（週一進度）",
+            "color": "#EF6C3A"
+          },
+          {
+            "text": "多聽聽英文 🩵（通勤聽一段 BBC 或六人行）",
+            "color": "#20A4C8"
+          },
+          {
+            "text": "測試 Grok Bot 連結 Tailscale（小雜事裡唯一有日期的）",
+            "color": "#5B6CF0"
+          }
+        ],
+        "style": "numbered"
+      },
+      {
+        "label": "今天到期",
+        "rows": [
+          {
+            "text": "CS : APP ~ Lecture 6 🏖️",
+            "color": "#EF6C3A"
+          },
+          {
+            "text": "東看看西看看 🫐",
+            "color": "#5B6CF0"
+          },
+          {
+            "text": "多聽聽英文 🩵",
+            "color": "#20A4C8"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "今天的行程",
+        "rows": [
+          {
+            "tag": "11/30 (一)",
+            "text": "無行程",
             "muted": true,
-            "color": "#4b5075"
+            "color": "#C9CDD3"
           }
         ],
         "style": "dot"
@@ -23,79 +59,72 @@
         "label": "小雜事（還沒做）",
         "rows": [
           {
-            "text": "記錄生活 🌱",
-            "color": "#4ADE80"
+            "text": "記錄生活🌱",
+            "color": "#2BB673"
           },
           {
             "text": "看看精油",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           },
           {
             "text": "多練練車 / 看看路上的車 / 開車規則",
-            "color": "#FFB86B"
+            "color": "#F28C28"
           },
           {
             "text": "整理房間!! 把每個東西放好位置",
-            "color": "#FF7BA9"
+            "color": "#E5487B"
           },
           {
             "text": "買肌酸",
-            "color": "#5FD3F3"
+            "color": "#20A4C8"
           },
           {
             "text": "測試 Grok Bot 連結 Tailscale",
-            "color": "#8B9BFF"
+            "color": "#5B6CF0"
           },
           {
             "text": "買牙刷／牙膏收納用品",
-            "color": "#FF9F6B"
+            "color": "#EF6C3A"
           },
           {
             "text": "買牙膏",
-            "color": "#4ADE80"
+            "color": "#2BB673"
           },
           {
             "text": "買牙刷",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "今晚的行程",
+        "label": "今日小任務 🎲",
         "rows": [
           {
-            "tag": "11/29 (日)",
-            "text": "無行程",
-            "muted": true,
-            "color": "#4b5075"
+            "text": "拍一張你覺得「很新竹」的照片 📸（風、天橋、米粉攤都算）",
+            "color": "#F28C28"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "睡前清單",
+        "label": "今日加碼 💪",
         "rows": [
           {
-            "text": "伸展拉筋 🙆",
-            "color": "#4ADE80"
+            "text": "學攝影🌃：打開手機格線，用九宮格拍 3 張（剛好配今天的小任務）｜Enzo《這樣構圖最好看－九宮格法》",
+            "color": "#E5487B"
           },
           {
-            "text": "冥想 🧘",
-            "color": "#C49BFF"
-          },
-          {
-            "text": "Daily Recap",
-            "color": "#5FD3F3"
+            "text": "打字練習 🙌：Monkeytype 打 3 輪 60 秒，記下 WPM｜Monkeytype",
+            "color": "#EF6C3A"
           }
         ],
-        "style": "numbered"
+        "style": "dot"
       }
     ],
     "notes": [
-      "今天的小任務：用手寫一段話 ✍️，睡前順手寫兩句也算",
-      "今日加碼：穿搭打扮 ✨、LeetCode 刷一題 📍，有空再做就好",
-      "明天週一又要上班，早點睡 😴"
+      "行事曆 10 個日曆都有顯示，今天沒排行程",
+      "備忘錄最近沒看到有時效的待辦"
     ]
   }
 }
