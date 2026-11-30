@@ -1,6 +1,18 @@
 {
   "days": [
     {
+      "date": "2026-11-30",
+      "label": "2026-11-30（一）",
+      "items": [
+        {
+          "category": "學習",
+          "bot": "成長教練",
+          "title": "每週技術精讀：Instagram 的分散式 ID 設計（W1）",
+          "href": "https://penguin-yeh.github.io/csapp-ddia-study/"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "label": "2026-11-29（日）",
       "items": [
