@@ -1,39 +1,56 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T17:36:20+08:00",
-  "slot": "evening",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T08:59:27+08:00",
+  "slot": "morning",
   "card": {
-    "theme": "evening",
-    "header_small": "Apple 小秘書 · 12/1 (二) 晚上",
-    "headline": "週二辛苦了，晚上好 🌙",
-    "sub": "還有 3 件今天的事沒打勾 · 今晚沒有行程",
+    "header_small": "Apple 小秘書 · 12/2 (三)",
+    "headline": "週三早安，一週過一半了 ☀️",
+    "sub": "今天沒有行程 · 3 件今天到期",
     "sections": [
       {
-        "label": "今天還沒完成",
+        "label": "今天先做",
         "rows": [
           {
-            "text": "DDIA 2 📘",
-            "color": "#FFB86B"
+            "text": "CS:APP Lecture 6 🏖️（週三進度）",
+            "color": "#EF6C3A"
+          },
+          {
+            "text": "多聽聽英文 🩵（通勤聽一段 BBC 或六人行）",
+            "color": "#20A4C8"
+          },
+          {
+            "text": "買牙刷、牙膏（小雜事順手解決）",
+            "color": "#2BB673"
+          }
+        ],
+        "style": "numbered"
+      },
+      {
+        "label": "今天到期",
+        "rows": [
+          {
+            "text": "CS : APP ~ Lecture 6 🏖️",
+            "color": "#EF6C3A"
           },
           {
             "text": "東看看西看看 🫐",
-            "color": "#8B9BFF"
+            "color": "#5B6CF0"
           },
           {
             "text": "多聽聽英文 🩵",
-            "color": "#5FD3F3"
+            "color": "#20A4C8"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "今晚的行程",
+        "label": "今天的行程",
         "rows": [
           {
-            "tag": "12/1 (二)",
+            "tag": "12/2 (三)",
             "text": "無行程",
             "muted": true,
-            "color": "#4b5075"
+            "color": "#C9CDD3"
           }
         ],
         "style": "dot"
@@ -42,68 +59,72 @@
         "label": "小雜事（還沒做）",
         "rows": [
           {
-            "text": "測試 Grok Bot 連結 Tailscale",
-            "color": "#8B9BFF"
-          },
-          {
-            "text": "記錄生活 🌱",
-            "color": "#4ADE80"
+            "text": "記錄生活🌱",
+            "color": "#2BB673"
           },
           {
             "text": "看看精油",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           },
           {
             "text": "多練練車 / 看看路上的車 / 開車規則",
-            "color": "#FFB86B"
+            "color": "#F28C28"
           },
           {
             "text": "整理房間!! 把每個東西放好位置",
-            "color": "#FF7BA9"
+            "color": "#E5487B"
           },
           {
             "text": "買肌酸",
-            "color": "#5FD3F3"
+            "color": "#20A4C8"
+          },
+          {
+            "text": "測試 Grok Bot 連結 Tailscale",
+            "color": "#5B6CF0"
           },
           {
             "text": "買牙刷／牙膏收納用品",
-            "color": "#FF9F6B"
+            "color": "#EF6C3A"
           },
           {
             "text": "買牙膏",
-            "color": "#4ADE80"
+            "color": "#2BB673"
           },
           {
             "text": "買牙刷",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "睡前清單",
+        "label": "今日小任務 🎲",
         "rows": [
           {
-            "text": "伸展拉筋 🙆",
-            "color": "#4ADE80"
-          },
-          {
-            "text": "冥想 🧘",
-            "color": "#C49BFF"
-          },
-          {
-            "text": "Daily Recap",
-            "color": "#5FD3F3"
+            "text": "在 Google Maps 存一個想去的新地方 📍（滑一滑存起來就好）",
+            "color": "#F28C28"
           }
         ],
-        "style": "numbered"
+        "style": "dot"
+      },
+      {
+        "label": "今日加碼 💪",
+        "rows": [
+          {
+            "text": "穿搭 打扮有的沒的 ✨：用「黑白灰＋一個大地色」配一套明天的衣服｜YouTube《男生秋冬平價質感穿搭訣竅》",
+            "color": "#E5487B"
+          },
+          {
+            "text": "DDIA 2 🫯：讀第二章「關係模型 vs 文件模型」一節，寫三行重點｜DDIA 繁中翻譯 第二章",
+            "color": "#5B6CF0"
+          }
+        ],
+        "style": "dot"
       }
     ],
     "notes": [
-      "今天的小任務：下班繞去一間沒逛過的小店 🛍️，有空順手逛逛就好",
-      "今日加碼：探索沒去過的地方🌄（跟小任務剛好一起）＋ CS:APP 讀一小段",
-      "牙刷、牙膏可以順路一起買 🪥",
-      "週二辛苦了，早點睡 😴"
+      "行事曆 10 個日曆都有顯示，今天沒排行程",
+      "備忘錄最近沒看到有時效的待辦"
     ]
   }
 }
