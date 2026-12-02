@@ -1,6 +1,18 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "label": "2026-12-02（三）",
+      "items": [
+        {
+          "category": "X",
+          "bot": "X Researcher",
+          "title": "X 早報",
+          "href": "https://penguin-yeh.github.io/x-trends/?v=20261202"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "label": "2026-12-01（二）",
       "items": [
@@ -821,7 +833,9 @@
           "href": "https://penguin-yeh.github.io/weekend-fun/2026-11-07.html"
         }
       ]
-    },
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-01",
       "label": "2026-11-01（日）",
@@ -840,6 +854,5 @@
         }
       ]
     }
-  ],
-  "history": []
+  ]
 }
