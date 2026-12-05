@@ -1,23 +1,53 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T17:28:54+08:00",
-  "slot": "evening",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T09:05:26+08:00",
+  "slot": "morning",
   "card": {
-    "theme": "evening",
-    "header_small": "Apple 小秘書 · 12/4 (五) 晚上",
-    "headline": "週五辛苦了，週末要來了 🌙",
-    "sub": "還有 2 件今天的習慣沒打勾",
+    "header_small": "Apple 小秘書 · 12/5 (六)",
+    "headline": "週六早安，慢慢來 ☀️",
+    "sub": "2 個全天行程 · 沒有到期提醒",
     "sections": [
       {
-        "label": "今天還沒完成",
+        "label": "今天先做",
         "rows": [
           {
-            "text": "東看看西看看 🫐",
-            "color": "#8B9BFF"
+            "text": "💳 繳費提醒",
+            "color": "#EF6C3A"
           },
           {
-            "text": "多聽聽英文 🩵",
-            "color": "#5FD3F3"
+            "text": "💊 晚上的私人提醒",
+            "color": "#5B6CF0"
+          },
+          {
+            "text": "出門買牙刷、牙膏 🪥（週末剛好順手）",
+            "color": "#2BB673"
+          }
+        ],
+        "style": "numbered"
+      },
+      {
+        "label": "今天的行程",
+        "rows": [
+          {
+            "tag": "全天",
+            "text": "💳 繳費提醒",
+            "color": "#2BB673"
+          },
+          {
+            "tag": "全天",
+            "text": "💊 晚上的私人提醒",
+            "color": "#20A4C8"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "今天到期",
+        "rows": [
+          {
+            "text": "週末沒有到期的提醒 🎉",
+            "muted": true,
+            "color": "#C9CDD3"
           }
         ],
         "style": "dot"
@@ -27,78 +57,71 @@
         "rows": [
           {
             "text": "記錄生活🌱",
-            "color": "#4ADE80"
+            "color": "#2BB673"
           },
           {
             "text": "看看精油",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           },
           {
             "text": "多練練車 / 看看路上的車 / 開車規則",
-            "color": "#FFB86B"
+            "color": "#F28C28"
           },
           {
             "text": "整理房間!! 把每個東西放好位置",
-            "color": "#FF7BA9"
+            "color": "#E5487B"
           },
           {
             "text": "買肌酸",
-            "color": "#5FD3F3"
+            "color": "#20A4C8"
           },
           {
             "text": "測試 Grok Bot 連結 Tailscale",
-            "color": "#8B9BFF"
+            "color": "#5B6CF0"
           },
           {
             "text": "買牙刷／牙膏收納用品",
-            "color": "#FF9F6B"
+            "color": "#EF6C3A"
           },
           {
             "text": "買牙膏",
-            "color": "#4ADE80"
+            "color": "#2BB673"
           },
           {
             "text": "買牙刷",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "今晚的行程",
+        "label": "今日小任務 🎲",
         "rows": [
           {
-            "tag": "12/4 (五)",
-            "text": "無行程",
-            "muted": true,
-            "color": "#4b5075"
+            "text": "找一家沒吃過的早餐店 🥪（週六早上剛好，隨便挑一間試試）",
+            "color": "#F28C28"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "睡前清單",
+        "label": "今日加碼 💪",
         "rows": [
           {
-            "text": "伸展拉筋 🙆",
-            "color": "#4ADE80"
+            "text": "穿搭 打扮有的沒的 ✨：試一套「薄長袖＋針織衫＋外套」洋蔥式疊穿，出門拍張鏡子照｜YouTube《MENS WINTER LAYERING》",
+            "color": "#E5487B"
           },
           {
-            "text": "冥想 🧘",
-            "color": "#C49BFF"
-          },
-          {
-            "text": "Daily Recap",
-            "color": "#5FD3F3"
+            "text": "多聽聽英文 🩵：吃早餐時聽一集 6 Minute English，跟讀 3 句｜BBC Learning English",
+            "color": "#20A4C8"
           }
         ],
-        "style": "numbered"
+        "style": "dot"
       }
     ],
     "notes": [
-      "今天的小任務：買一朵花或一株小植物 🌱，回家路上順手帶一朵",
-      "今日加碼：換條沒騎過的路回家 🌄、keybr 打字練 10 分鐘 🙌",
-      "牙刷牙膏拖好幾天了，下班順路買一下 🪥"
+      "行事曆 10 個日曆都有顯示，今天只有 2 個全天提醒",
+      "備忘錄最近沒有新的待辦或期限"
     ]
   }
 }
