@@ -1,20 +1,56 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06T17:36:32+08:00",
-  "slot": "evening",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T09:02:43+08:00",
+  "slot": "morning",
   "card": {
-    "theme": "evening",
-    "header_small": "Apple 小秘書 · 12/6 (日) 傍晚",
-    "headline": "週日傍晚好 🌙",
-    "sub": "今天沒有到期的事，輕鬆收尾就好",
+    "header_small": "Apple 小秘書 · 12/7 (一)",
+    "headline": "週一早安，今天沒有行程 ☀️",
+    "sub": "3 件今天到期 · 小雜事 9 件",
     "sections": [
       {
-        "label": "今天還沒完成",
+        "label": "今天先做",
         "rows": [
           {
-            "text": "今天沒有到期的提醒 🎉",
+            "text": "CS:APP Lecture 6 🏖️（週一進度）",
+            "color": "#EF6C3A"
+          },
+          {
+            "text": "出門買牙刷、牙膏 🪥",
+            "color": "#E5487B"
+          },
+          {
+            "text": "多聽聽英文 🩵（通勤聽一段）",
+            "color": "#20A4C8"
+          }
+        ],
+        "style": "numbered"
+      },
+      {
+        "label": "今天的行程",
+        "rows": [
+          {
+            "tag": "12/7 (一)",
+            "text": "無行程",
             "muted": true,
-            "color": "#4b5075"
+            "color": "#C9CDD3"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "今天到期",
+        "rows": [
+          {
+            "text": "CS : APP ~ Lecture 6 🏖️",
+            "color": "#EF6C3A"
+          },
+          {
+            "text": "東看看西看看 🫐",
+            "color": "#5B6CF0"
+          },
+          {
+            "text": "多聽聽英文 🩵",
+            "color": "#20A4C8"
           }
         ],
         "style": "dot"
@@ -23,79 +59,72 @@
         "label": "小雜事（還沒做）",
         "rows": [
           {
-            "text": "記錄生活 🌱",
-            "color": "#4ADE80"
+            "text": "記錄生活🌱",
+            "color": "#2BB673"
           },
           {
             "text": "看看精油",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           },
           {
             "text": "多練練車 / 看看路上的車 / 開車規則",
-            "color": "#FFB86B"
+            "color": "#F28C28"
           },
           {
             "text": "整理房間!! 把每個東西放好位置",
-            "color": "#FF7BA9"
+            "color": "#E5487B"
           },
           {
             "text": "買肌酸",
-            "color": "#5FD3F3"
+            "color": "#20A4C8"
           },
           {
             "text": "測試 Grok Bot 連結 Tailscale",
-            "color": "#8B9BFF"
+            "color": "#5B6CF0"
           },
           {
-            "text": "買牙刷 / 牙膏收納用品",
-            "color": "#FF9F6B"
+            "text": "買牙刷／牙膏收納用品",
+            "color": "#EF6C3A"
           },
           {
             "text": "買牙膏",
-            "color": "#4ADE80"
+            "color": "#2BB673"
           },
           {
             "text": "買牙刷",
-            "color": "#C49BFF"
+            "color": "#9B59D0"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "今晚的行程",
+        "label": "今日小任務 🎲",
         "rows": [
           {
-            "tag": "12/6 (日)",
-            "text": "無行程",
-            "muted": true,
-            "color": "#4b5075"
+            "text": "給很久沒聯絡的朋友傳個訊息 💬（一句「最近好嗎」就很夠）",
+            "color": "#F28C28"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "睡前清單",
+        "label": "今日加碼 💪",
         "rows": [
           {
-            "text": "伸展拉筋 🙆",
-            "color": "#4ADE80"
+            "text": "探索沒去過的地方🌄：下班繞去新竹火車站—迎曦門—護城河走 15 分鐘｜YouTube《新竹最美的古蹟散步路線》",
+            "color": "#E5487B"
           },
           {
-            "text": "冥想 🧘",
-            "color": "#C49BFF"
-          },
-          {
-            "text": "Daily Recap",
-            "color": "#5FD3F3"
+            "text": "DDIA 2 🫯：看第二章（上）「數據模型與查詢語言」前 20 分鐘，記三行重點｜DDIA 讀書逐章分享",
+            "color": "#20A4C8"
           }
         ],
-        "style": "numbered"
+        "style": "dot"
       }
     ],
     "notes": [
-      "今天的小任務：學一個新的英文單字並用一次 📖，睡前打一句也算",
-      "今日加碼：學攝影🌃、CS:APP Lecture 6，有空挑一件做做",
-      "明天週一，早點睡 😴"
+      "行事曆 10 個日曆都有顯示，今天沒有行程",
+      "備忘錄 GG 裡週一的工作清單還有幾項沒勾，上班時記得看一下"
     ]
   }
 }
