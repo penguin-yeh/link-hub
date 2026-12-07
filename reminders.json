@@ -1,130 +1,53 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T09:02:43+08:00",
-  "slot": "morning",
+  "updated_at": "2026-12-07T17:34:55+08:00",
+  "slot": "evening",
   "card": {
-    "header_small": "Apple 小秘書 · 12/7 (一)",
-    "headline": "週一早安，今天沒有行程 ☀️",
-    "sub": "3 件今天到期 · 小雜事 9 件",
+    "theme": "evening",
+    "header_small": "Apple 小秘書 · 12/7 (一) 晚上",
+    "headline": "週一辛苦了，晚上好 🌙",
+    "sub": "iCloud 登入過期，今天的提醒和行程暫時讀不到",
     "sections": [
       {
-        "label": "今天先做",
+        "label": "今日加碼（有空再做）",
         "rows": [
           {
-            "text": "CS:APP Lecture 6 🏖️（週一進度）",
-            "color": "#EF6C3A"
+            "text": "探索沒去過的地方 🌄",
+            "color": "#FFB86B"
           },
           {
-            "text": "出門買牙刷、牙膏 🪥",
-            "color": "#E5487B"
-          },
-          {
-            "text": "多聽聽英文 🩵（通勤聽一段）",
-            "color": "#20A4C8"
+            "text": "DDIA 2 🫯",
+            "color": "#5FD3F3"
           }
         ],
-        "style": "numbered"
+        "style": "dot"
       },
       {
-        "label": "今天的行程",
+        "label": "今天的小任務 🎲",
         "rows": [
           {
-            "tag": "12/7 (一)",
-            "text": "無行程",
+            "text": "給很久沒聯絡的朋友傳個訊息",
+            "color": "#C49BFF"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "提醒 / 行程 / 小雜事",
+        "rows": [
+          {
+            "text": "iCloud 需要重新登入，登回去後就能補上",
             "muted": true,
-            "color": "#C9CDD3"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "今天到期",
-        "rows": [
-          {
-            "text": "CS : APP ~ Lecture 6 🏖️",
-            "color": "#EF6C3A"
-          },
-          {
-            "text": "東看看西看看 🫐",
-            "color": "#5B6CF0"
-          },
-          {
-            "text": "多聽聽英文 🩵",
-            "color": "#20A4C8"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "小雜事（還沒做）",
-        "rows": [
-          {
-            "text": "記錄生活🌱",
-            "color": "#2BB673"
-          },
-          {
-            "text": "看看精油",
-            "color": "#9B59D0"
-          },
-          {
-            "text": "多練練車 / 看看路上的車 / 開車規則",
-            "color": "#F28C28"
-          },
-          {
-            "text": "整理房間!! 把每個東西放好位置",
-            "color": "#E5487B"
-          },
-          {
-            "text": "買肌酸",
-            "color": "#20A4C8"
-          },
-          {
-            "text": "測試 Grok Bot 連結 Tailscale",
-            "color": "#5B6CF0"
-          },
-          {
-            "text": "買牙刷／牙膏收納用品",
-            "color": "#EF6C3A"
-          },
-          {
-            "text": "買牙膏",
-            "color": "#2BB673"
-          },
-          {
-            "text": "買牙刷",
-            "color": "#9B59D0"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "今日小任務 🎲",
-        "rows": [
-          {
-            "text": "給很久沒聯絡的朋友傳個訊息 💬（一句「最近好嗎」就很夠）",
-            "color": "#F28C28"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "今日加碼 💪",
-        "rows": [
-          {
-            "text": "探索沒去過的地方🌄：下班繞去新竹火車站—迎曦門—護城河走 15 分鐘｜YouTube《新竹最美的古蹟散步路線》",
-            "color": "#E5487B"
-          },
-          {
-            "text": "DDIA 2 🫯：看第二章（上）「數據模型與查詢語言」前 20 分鐘，記三行重點｜DDIA 讀書逐章分享",
-            "color": "#20A4C8"
+            "color": "#4b5075"
           }
         ],
         "style": "dot"
       }
     ],
     "notes": [
-      "行事曆 10 個日曆都有顯示，今天沒有行程",
-      "備忘錄 GG 裡週一的工作清單還有幾項沒勾，上班時記得看一下"
+      "今天的小任務：給很久沒聯絡的朋友傳個訊息，有空可以順手做 💬",
+      "今日加碼：下班順路繞一條沒走過的路，或翻幾頁 DDIA 就很棒",
+      "今天是面膜日，記得敷一下再睡 😴"
     ]
   }
 }
