@@ -5,6 +5,12 @@
       "label": "2026-12-07（一）",
       "items": [
         {
+          "category": "X",
+          "bot": "X Researcher",
+          "title": "X 早報",
+          "href": "https://penguin-yeh.github.io/x-trends/?v=20261207"
+        },
+        {
           "category": "學習",
           "bot": "成長教練",
           "title": "每週技術精讀：LevelDB 的整數編碼原始碼（W1）",
