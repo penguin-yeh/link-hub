@@ -1,6 +1,18 @@
 {
   "days": [
     {
+      "date": "2026-12-07",
+      "label": "2026-12-07（一）",
+      "items": [
+        {
+          "category": "學習",
+          "bot": "成長教練",
+          "title": "每週技術精讀：LevelDB 的整數編碼原始碼（W1）",
+          "href": "https://penguin-yeh.github.io/csapp-ddia-study/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "label": "2026-12-06（日）",
       "items": [
@@ -821,7 +833,9 @@
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026110721"
         }
       ]
-    },
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-06",
       "label": "2026-11-06（五）",
@@ -845,9 +859,7 @@
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026110621"
         }
       ]
-    }
-  ],
-  "history": [
+    },
     {
       "date": "2026-11-05",
       "label": "2026-11-05（四）",
