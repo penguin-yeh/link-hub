@@ -1,53 +1,68 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07T17:34:55+08:00",
-  "slot": "evening",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T09:01:35+08:00",
+  "slot": "morning",
   "card": {
-    "theme": "evening",
-    "header_small": "Apple 小秘書 · 12/7 (一) 晚上",
-    "headline": "週一辛苦了，晚上好 🌙",
-    "sub": "iCloud 登入過期，今天的提醒和行程暫時讀不到",
+    "header_small": "Apple 小秘書 · 12/8 (二)",
+    "headline": "週二早安 ☀️",
+    "sub": "iCloud 登入過期，今天的提醒和行程還沒讀到",
     "sections": [
       {
-        "label": "今日加碼（有空再做）",
+        "label": "今天先做",
         "rows": [
           {
-            "text": "探索沒去過的地方 🌄",
-            "color": "#FFB86B"
+            "text": "跑步：下班後 3 公里輕鬆跑 🏃",
+            "color": "#2BB673"
           },
           {
-            "text": "DDIA 2 🫯",
-            "color": "#5FD3F3"
+            "text": "LeetCode 一題 Easy（125 Valid Palindrome）",
+            "color": "#EF6C3A"
+          },
+          {
+            "text": "順手拍 3 張有趣的招牌 📸",
+            "color": "#20A4C8"
           }
         ],
-        "style": "dot"
+        "style": "numbered"
       },
       {
-        "label": "今天的小任務 🎲",
+        "label": "今天的行程 / 到期提醒",
         "rows": [
           {
-            "text": "給很久沒聯絡的朋友傳個訊息",
-            "color": "#C49BFF"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "提醒 / 行程 / 小雜事",
-        "rows": [
-          {
-            "text": "iCloud 需要重新登入，登回去後就能補上",
+            "text": "iCloud 需要重新登入，這次沒讀到",
             "muted": true,
-            "color": "#4b5075"
+            "color": "#C9CDD3"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "今日小任務 🎲",
+        "rows": [
+          {
+            "text": "用手機拍 3 張街上有趣的招牌 📸（通勤路上隨手拍就好）",
+            "color": "#F28C28"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "今日加碼 💪",
+        "rows": [
+          {
+            "text": "跑步：3 公里輕鬆跑，練「腳落在身體正下方」｜生鮮時書《像原地跑一樣向前跑》",
+            "color": "#2BB673"
+          },
+          {
+            "text": "LeetCode 刷刷 📍：做一題 Easy 的 Two Pointers（125 Valid Palindrome）｜Hogan Techs 解題教學",
+            "color": "#5B6CF0"
           }
         ],
         "style": "dot"
       }
     ],
     "notes": [
-      "今天的小任務：給很久沒聯絡的朋友傳個訊息，有空可以順手做 💬",
-      "今日加碼：下班順路繞一條沒走過的路，或翻幾頁 DDIA 就很棒",
-      "今天是面膜日，記得敷一下再睡 😴"
+      "iCloud 登入過期，重新登入後我再幫你補上今天的提醒、行程和小雜事"
     ]
   }
 }
