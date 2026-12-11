@@ -1,69 +1,61 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T09:04:25+08:00",
-  "slot": "morning",
+  "updated_at": "2026-12-11T17:33:55+08:00",
+  "slot": "evening",
   "card": {
-    "header_small": "Apple 小秘書 · 12/11 (五)",
-    "headline": "週五早安 ☀️",
+    "theme": "evening",
+    "header_small": "Apple 小秘書 · 12/11 (五) 晚上",
+    "headline": "週五辛苦了，晚上好 🌙",
     "sub": "iCloud 登入過期，今天的提醒和行程還沒讀到",
     "sections": [
       {
-        "label": "今天先做",
-        "rows": [
-          {
-            "text": "早上搭配一套洋蔥式穿搭出門 🧥",
-            "color": "#2BB673"
-          },
-          {
-            "text": "讀 CS:APP 一小節，或看一段 15-213 課程影片 📘",
-            "color": "#5B6CF0"
-          },
-          {
-            "text": "用左手刷牙或吃一餐飯 ✋",
-            "color": "#EF6C3A"
-          }
-        ],
-        "style": "numbered"
-      },
-      {
-        "label": "今天的行程 / 到期提醒",
+        "label": "今天的提醒 / 今晚行程",
         "rows": [
           {
             "text": "iCloud 需要重新登入，這次沒讀到",
             "muted": true,
-            "color": "#C9CDD3"
+            "color": "#4b5075"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "今日小任務 🎲",
+        "label": "今天的加碼，有空順手做",
         "rows": [
           {
-            "text": "試著用左手做一件小事，例如刷牙、滑手機或用湯匙吃飯 ✋",
-            "color": "#F28C28"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "今日加碼 💪",
-        "rows": [
-          {
-            "text": "穿搭 打扮有的沒的 ✨：用「內層排汗＋中層保暖＋外層防風」搭一套冬天穿搭｜做衣服 找胖哥",
-            "color": "#2BB673"
+            "text": "穿搭 打扮有的沒的 ✨：試搭一套冬天洋蔥式穿搭",
+            "color": "#4ADE80"
           },
           {
-            "text": "CS:APP：讀完目前章節的一小節，或看 15 分鐘課程影片｜CMU 15-213 中英字幕",
-            "color": "#5B6CF0"
+            "text": "CS:APP：讀一小節或看 15 分鐘 15-213",
+            "color": "#8B9BFF"
           }
         ],
         "style": "dot"
+      },
+      {
+        "label": "睡前提醒",
+        "rows": [
+          {
+            "text": "伸展拉筋 🙆",
+            "color": "#4ADE80"
+          },
+          {
+            "text": "冥想 🧘",
+            "color": "#C49BFF"
+          },
+          {
+            "text": "Daily Recap",
+            "color": "#5FD3F3"
+          }
+        ],
+        "style": "numbered"
       }
     ],
     "notes": [
-      "iCloud 登入過期，重新登入後我再幫你補上今天的提醒、行程和小雜事",
-      "週五了，撐一下就放週末 🎉"
+      "今天的小任務：試著用左手做一件小事 ✋，有空可以順手做",
+      "睡前清單是照上次的內容，iCloud 登回去後我再幫你補上小雜事和今天的事",
+      "週末到了，早點休息 😴"
     ]
   }
 }
