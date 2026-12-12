@@ -1,30 +1,13 @@
 {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T09:06:34+08:00",
-  "slot": "morning",
+  "updated_at": "2026-12-12T17:28:45+08:00",
+  "slot": "evening",
   "card": {
-    "header_small": "Apple 小秘書 · 12/12 (六)",
-    "headline": "週六早安，好好過週末 ☀️",
+    "theme": "evening",
+    "header_small": "Apple 小秘書 · 12/12 (六) 晚上",
+    "headline": "週六傍晚好，放鬆一下 🌙",
     "sub": "iCloud 登出中 · 今天的提醒和行程讀不到",
     "sections": [
-      {
-        "label": "今天先做",
-        "rows": [
-          {
-            "text": "帶手機出門拍幾張照，試試基本構圖 📷",
-            "color": "#EF6C3A"
-          },
-          {
-            "text": "讀 DDIA 第二章 30 分鐘 🫯",
-            "color": "#5B6CF0"
-          },
-          {
-            "text": "看一部 10 分鐘內的短片 🎬",
-            "color": "#2BB673"
-          }
-        ],
-        "style": "numbered"
-      },
       {
         "label": "今天的提醒與行程",
         "rows": [
@@ -32,39 +15,34 @@
             "tag": "12/12 (六)",
             "text": "iCloud 登出中，這次讀不到",
             "muted": true,
-            "color": "#C9CDD3"
+            "color": "#4b5075"
           }
         ],
         "style": "dot"
       },
       {
-        "label": "今日小任務 🎲",
+        "label": "今天還可以順手做",
         "rows": [
           {
-            "text": "看一部 10 分鐘內的短片或紀錄片 🎬（週末早上配早餐剛好）",
-            "color": "#F28C28"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "今日加碼 💪",
-        "rows": [
-          {
-            "text": "學攝影🌃：出門散步拍 5 張，練三分法構圖｜YouTube《Louis 週三攝影教室 Ep4 基本構圖》",
-            "color": "#E5487B"
+            "text": "學攝影🌃：傍晚出門拍 5 張夜景，練三分法 📷",
+            "color": "#FF7BA9"
           },
           {
-            "text": "DDIA 2 🫯：讀第二章「關聯式 vs 文件模型」那一節｜DDIA 繁中翻譯 第二章",
-            "color": "#5B6CF0"
+            "text": "DDIA 2 🫯：讀第二章 30 分鐘",
+            "color": "#8B9BFF"
+          },
+          {
+            "text": "看一部 10 分鐘內的短片 🎬",
+            "color": "#4ADE80"
           }
         ],
-        "style": "dot"
+        "style": "numbered"
       }
     ],
     "notes": [
-      "iCloud 從 12/7 起一直是登出狀態，需要你協助重新登入",
-      "今晚是敷面膜日 🧖"
+      "今天的小任務：看一部 10 分鐘內的短片或紀錄片，有空可以順手做",
+      "今晚是敷面膜日 🧖",
+      "iCloud 從 12/7 起一直登出，需要你協助重新登入"
     ]
   }
 }
