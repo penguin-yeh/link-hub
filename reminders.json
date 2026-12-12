@@ -1,61 +1,70 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11T17:33:55+08:00",
-  "slot": "evening",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T09:06:34+08:00",
+  "slot": "morning",
   "card": {
-    "theme": "evening",
-    "header_small": "Apple 小秘書 · 12/11 (五) 晚上",
-    "headline": "週五辛苦了，晚上好 🌙",
-    "sub": "iCloud 登入過期，今天的提醒和行程還沒讀到",
+    "header_small": "Apple 小秘書 · 12/12 (六)",
+    "headline": "週六早安，好好過週末 ☀️",
+    "sub": "iCloud 登出中 · 今天的提醒和行程讀不到",
     "sections": [
       {
-        "label": "今天的提醒 / 今晚行程",
+        "label": "今天先做",
         "rows": [
           {
-            "text": "iCloud 需要重新登入，這次沒讀到",
-            "muted": true,
-            "color": "#4b5075"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "今天的加碼，有空順手做",
-        "rows": [
-          {
-            "text": "穿搭 打扮有的沒的 ✨：試搭一套冬天洋蔥式穿搭",
-            "color": "#4ADE80"
+            "text": "帶手機出門拍幾張照，試試基本構圖 📷",
+            "color": "#EF6C3A"
           },
           {
-            "text": "CS:APP：讀一小節或看 15 分鐘 15-213",
-            "color": "#8B9BFF"
-          }
-        ],
-        "style": "dot"
-      },
-      {
-        "label": "睡前提醒",
-        "rows": [
-          {
-            "text": "伸展拉筋 🙆",
-            "color": "#4ADE80"
+            "text": "讀 DDIA 第二章 30 分鐘 🫯",
+            "color": "#5B6CF0"
           },
           {
-            "text": "冥想 🧘",
-            "color": "#C49BFF"
-          },
-          {
-            "text": "Daily Recap",
-            "color": "#5FD3F3"
+            "text": "看一部 10 分鐘內的短片 🎬",
+            "color": "#2BB673"
           }
         ],
         "style": "numbered"
+      },
+      {
+        "label": "今天的提醒與行程",
+        "rows": [
+          {
+            "tag": "12/12 (六)",
+            "text": "iCloud 登出中，這次讀不到",
+            "muted": true,
+            "color": "#C9CDD3"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "今日小任務 🎲",
+        "rows": [
+          {
+            "text": "看一部 10 分鐘內的短片或紀錄片 🎬（週末早上配早餐剛好）",
+            "color": "#F28C28"
+          }
+        ],
+        "style": "dot"
+      },
+      {
+        "label": "今日加碼 💪",
+        "rows": [
+          {
+            "text": "學攝影🌃：出門散步拍 5 張，練三分法構圖｜YouTube《Louis 週三攝影教室 Ep4 基本構圖》",
+            "color": "#E5487B"
+          },
+          {
+            "text": "DDIA 2 🫯：讀第二章「關聯式 vs 文件模型」那一節｜DDIA 繁中翻譯 第二章",
+            "color": "#5B6CF0"
+          }
+        ],
+        "style": "dot"
       }
     ],
     "notes": [
-      "今天的小任務：試著用左手做一件小事 ✋，有空可以順手做",
-      "睡前清單是照上次的內容，iCloud 登回去後我再幫你補上小雜事和今天的事",
-      "週末到了，早點休息 😴"
+      "iCloud 從 12/7 起一直是登出狀態，需要你協助重新登入",
+      "今晚是敷面膜日 🧖"
     ]
   }
 }
