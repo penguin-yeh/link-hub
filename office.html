@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#12110f">
+  <title>從 Bot 辦公室打開</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* 從 Bot 辦公室的佈告欄點進來時用的外框：上面一條「回辦公室」，下面整頁放 penguin-yeh.github.io 底下的網站。 */
+    :root { --bg: #12110f; --fg: #fbf8f2; --faint: #948a7c; --line: #3a352e; --gold: #e2b15a;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); }
+    body { display: flex; flex-direction: column; }
+    .bar { flex: none; display: flex; align-items: center; gap: 10px; padding: 8px max(10px, env(safe-area-inset-right)) 8px max(10px, env(safe-area-inset-left)); padding-top: max(8px, env(safe-area-inset-top)); border-bottom: 1px solid var(--line); }
+    .bar a { color: var(--fg); text-decoration: none; font-family: var(--mono); font-size: .9rem; border: 1px solid var(--line); border-radius: 999px; padding: .4em .9em; white-space: nowrap; }
+    .bar a:hover, .bar a:focus-visible { border-color: var(--gold); color: var(--gold); }
+    .bar b { flex: 1; min-width: 0; font-size: .92rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+    .err { padding: 24px; color: var(--faint); }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <a id="back" href="https://claude.ai/artifact/LzBCZ6RcmQy3w6iUdwb6f2">← 回辦公室</a>
+    <b id="title"></b>
+    <a id="solo" href="./">單獨打開</a>
+  </div>
+  <script>
+  (() => {
+    "use strict";
+    // 只接受同一個網站（penguin-yeh.github.io）底下的路徑，例如 ?p=daily-news/
+    const p = new URLSearchParams(location.search).get("p") || "";
+    const ok = /^[a-z0-9][a-z0-9-]*\/[A-Za-z0-9._\/-]*$/.test(p) && !p.includes("..") && !p.includes("//");
+    const title = document.getElementById("title");
+    if (!ok) {
+      title.textContent = "這個連結不在每日連結總站的網站裡";
+      document.getElementById("solo").hidden = true;
+      return;
+    }
+    const url = new URL("/" + p, location.origin);
+    document.getElementById("solo").href = url.href;
+    title.textContent = p.replace(/\/$/, "");
+    const frame = document.createElement("iframe");
+    frame.src = url.href;
+    frame.title = "網站內容";
+    document.body.appendChild(frame);
+    frame.addEventListener("load", () => {
+      try {
+        const d = frame.contentDocument;
+        if (d && d.title) title.textContent = d.title;
+        // 外部網站多半不給放在框裡，改成開新分頁；同網站的連結留在框裡，上面的「回辦公室」一直都在。
+        d.addEventListener("click", (e) => {
+          const a = e.target.closest && e.target.closest("a[href]");
+          if (!a) return;
+          const to = new URL(a.href, d.baseURI);
+          if (to.origin !== location.origin) a.target = "_blank";
+        }, true);
+      } catch (_) {}
+    });
+  })();
+  </script>
+</body>
+</html>
