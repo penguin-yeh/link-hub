@@ -1,6 +1,18 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "label": "2026-12-14（一）",
+      "items": [
+        {
+          "category": "學習",
+          "bot": "成長教練",
+          "title": "每週技術精讀：Roaring bitmaps 論文（W1）",
+          "href": "https://penguin-yeh.github.io/csapp-ddia-study/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "label": "2026-12-13（日）",
       "items": [
@@ -815,7 +827,9 @@
           "href": "https://penguin-yeh.github.io/learning-daily/"
         }
       ]
-    },
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-13",
       "label": "2026-11-13（五）",
@@ -839,9 +853,7 @@
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026111321"
         }
       ]
-    }
-  ],
-  "history": [
+    },
     {
       "date": "2026-11-12",
       "label": "2026-11-12（四）",
