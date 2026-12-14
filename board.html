@@ -39,6 +39,9 @@
     body.idle { cursor: none; }
 
     /* 上列：時鐘＋來源燈號 */
+    /* 從 Bot 辦公室點電視過來時（?back=office）才出現的返回鍵 */
+    .back { position: fixed; top: 10px; left: 10px; z-index: 50; font-family: var(--mono); font-size: .9rem; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: .45em .95em; text-decoration: none; }
+    .back:hover, .back:focus-visible { border-color: var(--gold); color: var(--gold); }
     .top { display: flex; align-items: flex-end; justify-content: space-between; gap: 3vw; border-bottom: 1px solid var(--line); padding-bottom: 1.8vh; }
     .clock { font-family: var(--serif); font-size: clamp(2.2rem, 5.2vw, 6rem); line-height: .95; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
     .date { font-family: var(--mono); font-size: clamp(.8rem, 1.15vw, 1.35rem); color: var(--muted); margin-top: .9vh; letter-spacing: .06em; }
@@ -163,6 +166,7 @@
       <p id="gate-error" class="gate-error" hidden>密碼不對</p>
     </form>
   </section>
+  <a class="back" id="back" href="https://claude.ai/artifact/LzBCZ6RcmQy3w6iUdwb6f2" hidden>← 回辦公室</a>
   <header class="top">
     <div>
       <div class="clock" id="clock">--:--</div>
@@ -187,6 +191,7 @@
     const REFRESH_MIN = 20;                                          // 每 20 分鐘重抓內容
     const DIM = params.get("dim") === "1";                           // 深夜自動調暗：預設關閉，?dim=1 開啟
     const ONLY = (params.get("src") || "").split(",").filter(Boolean); // 只看部分來源：?src=news,x
+    if (params.get("back") === "office") document.getElementById("back").hidden = false; // 從 Bot 辦公室來：顯示「回辦公室」
 
     // 來源定義。顏色取自 STYLE.md 的類別色（深色版 --mark）。
     const SOURCES = {
