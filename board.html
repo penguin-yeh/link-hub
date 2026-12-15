@@ -198,11 +198,10 @@
     const SOURCES = {
       news:    { name: "新聞",  color: "#8eb7ea", base: "../daily-news/",     load: loadNews },
       x:       { name: "X",     color: "#f3f3f3", base: "../x-trends/",      load: loadX },
-      insight: { name: "洞察",  color: "#f0c27a", base: "../daily-insights/", load: loadInsights },
       weekend: { name: "週末",  color: "#ffb089", base: "../weekend-fun/",   load: loadWeekend },
     };
     // 來源權重：出現次數越多，被抽到的機率越高（新聞與 X 內容多，比較常出現）；相鄰兩則一定不同來源。
-    const PATTERN = ["news", "x", "insight", "news", "x", "weekend", "news", "x"];
+    const PATTERN = ["news", "x", "news", "x", "weekend", "news", "x"];
 
     const $ = (id) => document.getElementById(id);
     const txt = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
@@ -272,21 +271,6 @@
           const a = p.querySelector("a.btn");
           out.push({ title, sub: who, summary: txt(p.querySelector(".ps")), meta: date, image: pic(p, base), href: a ? a.href : abs("#" + date, base) });
         }
-      });
-      return out;
-    }
-
-    async function loadInsights(base) {
-      const doc = await getDoc(base + "index.html");
-      const day = doc.querySelector(".day");
-      if (!day) return [];
-      const date = day.dataset.date || "";
-      const out = [];
-      const verdict = txt(day.querySelector(".hero p"));
-      if (verdict) out.push({ title: "今日判讀", sub: "分析觀點", summary: verdict, note: txt(day.querySelector(".today")), meta: date, href: abs("#" + date, base) });
-      day.querySelectorAll("article.card").forEach((c) => {
-        const h = txt(c.querySelector("h3")); if (!h) return;
-        out.push({ title: h, sub: "我的見解", summary: txt(c.querySelector(".view p")) || txt(c.querySelector(".ana")), note: txt(c.querySelector(".learn p")), meta: date, image: pic(c, base), href: abs("#" + c.id, base) });
       });
       return out;
     }
