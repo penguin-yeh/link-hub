@@ -1,6 +1,18 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "label": "2026-12-16（三）",
+      "items": [
+        {
+          "category": "新聞",
+          "bot": "每天發生的事",
+          "title": "今日新聞統整",
+          "href": "https://penguin-yeh.github.io/daily-news/2026-12-15.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "label": "2026-12-15（二）",
       "items": [
@@ -833,7 +845,9 @@
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-16"
         }
       ]
-    },
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-15",
       "label": "2026-11-15（日）",
@@ -851,9 +865,7 @@
           "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-15"
         }
       ]
-    }
-  ],
-  "history": [
+    },
     {
       "date": "2026-11-14",
       "label": "2026-11-14（六）",
