@@ -9,6 +9,12 @@
           "bot": "每天發生的事",
           "title": "今日新聞統整",
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-15.html"
+        },
+        {
+          "category": "X",
+          "bot": "X Researcher",
+          "title": "X 更新 01:00（新增 16 則）",
+          "href": "https://penguin-yeh.github.io/x-trends/?v=2026121601"
         }
       ]
     },
@@ -23,16 +29,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-15.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/15",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-15"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 31 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026121521"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/15",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-15"
         }
       ]
     },
@@ -47,12 +53,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-14.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/14",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-14"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 34 則）",
@@ -63,6 +63,12 @@
           "bot": "成長教練",
           "title": "每週技術精讀：Roaring bitmaps 論文（W1）",
           "href": "https://penguin-yeh.github.io/csapp-ddia-study/"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/14",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-14"
         }
       ]
     },
@@ -77,12 +83,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-13.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/13",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-13"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 25 則）",
@@ -93,6 +93,12 @@
           "bot": "記帳小幫手",
           "title": "12/13 消費 NTcd /workspace/link-hub; git status -sb | head -5; git fetch -q; git checkout -q main; git pull -q --ff-only; git checkout -q -b exp-1213; python3 scripts/add_link.py --date 2026-12-13 --category 記帳 --bot \"記帳小幫手\" --title \"12/13 消費 NT$1,278\" --href \"https://penguin-yeh.github.io/expense-dashboard/?date=2026-12-13\" 2>&1 | tail -3; git add -A; git commit -qm \"記帳 12/13 link\"; git push -q origin exp-1213 2>&1|tail -2; gh pr create --fill --base main --head exp-1213 2>&1|tail -2,278",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-12-13"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/13",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-13"
         }
       ]
     },
@@ -149,16 +155,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-09.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/09",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-09"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 35 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026120921"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/09",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-09"
         }
       ]
     },
@@ -173,16 +179,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-08.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/08",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-08"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 24 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026120821"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/08",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-08"
         }
       ]
     },
@@ -197,12 +203,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-07.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/07",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-07"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 26 則）",
@@ -213,6 +213,12 @@
           "bot": "成長教練",
           "title": "每週技術精讀：LevelDB 的整數編碼原始碼（W1）",
           "href": "https://penguin-yeh.github.io/csapp-ddia-study/"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/07",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-07"
         }
       ]
     },
@@ -227,16 +233,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-06.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/06",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-06"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 30 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026120621"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/06",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-06"
         }
       ]
     },
@@ -251,16 +257,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-05.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/05",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-05"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 26 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026120521"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/05",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-05"
         }
       ]
     },
@@ -275,12 +281,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-04.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/04",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-04"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 27 則）",
@@ -291,6 +291,12 @@
           "bot": "記帳小幫手",
           "title": "12/4 消費 NT$38",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-12-04"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/04",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-04"
         }
       ]
     },
@@ -305,12 +311,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-03.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/03",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-03"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 28 則）",
@@ -321,6 +321,12 @@
           "bot": "週末去哪玩",
           "title": "12/12–12/13 週末推薦",
           "href": "https://penguin-yeh.github.io/weekend-fun/2026-12-12.html"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/03",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-03"
         }
       ]
     },
@@ -335,16 +341,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-02.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/02",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-02"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 32 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026120221"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/02",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-02"
         }
       ]
     },
@@ -359,12 +365,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-12-01.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 12/01",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-01"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 43 則）",
@@ -375,6 +375,12 @@
           "bot": "記帳小幫手",
           "title": "12/1 消費 NT$51",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-12-01"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 12/01",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-12-01"
         }
       ]
     },
@@ -389,12 +395,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-30.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/30",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-30"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 30 則）",
@@ -405,6 +405,12 @@
           "bot": "成長教練",
           "title": "每週技術精讀：Instagram 的分散式 ID 設計（W1）",
           "href": "https://penguin-yeh.github.io/csapp-ddia-study/"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/30",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-30"
         }
       ]
     },
@@ -417,12 +423,6 @@
           "bot": "每天發生的事",
           "title": "今日新聞統整",
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-29.html"
-        },
-        {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/29",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-29"
         },
         {
           "category": "X",
@@ -441,6 +441,12 @@
           "bot": "保養小助手",
           "title": "12/12 微針術前術後恢復清單",
           "href": "https://penguin-yeh.github.io/skincare-recovery/"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/29",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-29"
         }
       ]
     },
@@ -455,12 +461,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-28.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/28",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-28"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 24 則）",
@@ -471,6 +471,12 @@
           "bot": "記帳小幫手",
           "title": "11/28 消費 NT$687",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-28"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/28",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-28"
         }
       ]
     },
@@ -485,16 +491,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-27.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/27",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-27"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 26 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026112721"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/27",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-27"
         }
       ]
     },
@@ -509,12 +515,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-26.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/26",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-26"
-        },
-        {
           "category": "X",
           "bot": "X Researcher",
           "title": "X 更新 21:00（今天新增 30 則）",
@@ -525,6 +525,12 @@
           "bot": "週末去哪玩",
           "title": "12/5–12/6 週末推薦",
           "href": "https://penguin-yeh.github.io/weekend-fun/2026-12-05.html"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/26",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-26"
         }
       ]
     },
@@ -537,12 +543,6 @@
           "bot": "每天發生的事",
           "title": "今日新聞統整",
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-25.html"
-        },
-        {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/25",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-25"
         },
         {
           "category": "X",
@@ -561,6 +561,12 @@
           "bot": "X Free Credits Finder",
           "title": "省錢情報",
           "href": "https://penguin-yeh.github.io/savings/"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/25",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-25"
         }
       ]
     },
@@ -575,12 +581,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-24.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/24",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-24"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 13 則）",
@@ -591,6 +591,12 @@
           "bot": "記帳小幫手",
           "title": "11/24 消費 NT$99",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-24"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/24",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-24"
         }
       ]
     },
@@ -603,12 +609,6 @@
           "bot": "每天發生的事",
           "title": "今日新聞統整",
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-23.html"
-        },
-        {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/23",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-23"
         },
         {
           "category": "X",
@@ -627,6 +627,12 @@
           "bot": "記帳小幫手",
           "title": "11/23 消費 NT$335",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-23"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/23",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-23"
         }
       ]
     },
@@ -641,12 +647,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-22.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/22",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-22"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 10 則）",
@@ -657,6 +657,12 @@
           "bot": "記帳小幫手",
           "title": "11/22 消費 NT$834",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-22"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/22",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-22"
         }
       ]
     },
@@ -671,12 +677,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-21.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/21",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-21"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 15 則）",
@@ -687,6 +687,12 @@
           "bot": "記帳小幫手",
           "title": "11/21 消費 NT$134",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-21"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/21",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-21"
         }
       ]
     },
@@ -701,12 +707,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-20.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/20",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-20"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 15 則）",
@@ -717,6 +717,12 @@
           "bot": "記帳小幫手",
           "title": "11/20 消費 NT$309",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-20"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/20",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-20"
         }
       ]
     },
@@ -729,12 +735,6 @@
           "bot": "每天發生的事",
           "title": "今日新聞統整",
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-19.html"
-        },
-        {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/19",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-19"
         },
         {
           "category": "X",
@@ -753,6 +753,12 @@
           "bot": "週末去哪玩",
           "title": "11/28–11/29 週末推薦",
           "href": "https://penguin-yeh.github.io/weekend-fun/2026-11-28.html"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/19",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-19"
         }
       ]
     },
@@ -767,12 +773,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-18.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/18",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-18"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 16 則）",
@@ -783,6 +783,12 @@
           "bot": "記帳小幫手",
           "title": "11/18 消費 NT$110",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-18"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/18",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-18"
         }
       ]
     },
@@ -797,12 +803,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-17.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/17",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-17"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 17 則）",
@@ -813,6 +813,12 @@
           "bot": "記帳小幫手",
           "title": "11/17 消費 NT$307",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-17"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/17",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-17"
         }
       ]
     },
@@ -827,12 +833,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/2026-11-16.html"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/16",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-16"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 18 則）",
@@ -843,6 +843,12 @@
           "bot": "記帳小幫手",
           "title": "11/16 消費 NT$440",
           "href": "https://penguin-yeh.github.io/expense-dashboard/?date=2026-11-16"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/16",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-16"
         }
       ]
     }
@@ -895,16 +901,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261113"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/13",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-13"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 16 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026111321"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/13",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-13"
         }
       ]
     },
@@ -919,12 +925,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261112"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/12",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-12"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 14 則）",
@@ -935,6 +935,12 @@
           "bot": "週末去哪玩",
           "title": "11/21–11/22 週末推薦",
           "href": "https://penguin-yeh.github.io/weekend-fun/2026-11-21.html"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/12",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-12"
         }
       ]
     },
@@ -949,16 +955,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261111"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/11",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-11"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 14 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026111121"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/11",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-11"
         }
       ]
     },
@@ -973,16 +979,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261110"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/10",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-10"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 15 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026111021"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/10",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-10"
         }
       ]
     },
@@ -1027,16 +1033,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261107"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/07",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-07"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 17 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026110721"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/07",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-07"
         }
       ]
     },
@@ -1051,16 +1057,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261106"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/06",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-06"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 19 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026110621"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/06",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-06"
         }
       ]
     },
@@ -1075,12 +1081,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261105"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/05",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-05"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 15 則）",
@@ -1091,6 +1091,12 @@
           "bot": "週末去哪玩",
           "title": "11/14–11/15 週末推薦",
           "href": "https://penguin-yeh.github.io/weekend-fun/2026-11-14.html"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/05",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-05"
         }
       ]
     },
@@ -1105,16 +1111,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261104"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/04",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-04"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 12 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026110421"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/04",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-04"
         }
       ]
     },
@@ -1129,16 +1135,16 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261103"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/03",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-03"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 12 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026110321"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/03",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-03"
         }
       ]
     },
@@ -1153,12 +1159,6 @@
           "href": "https://penguin-yeh.github.io/daily-news/?v=20261102"
         },
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/02",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-02"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 24 則）",
@@ -1169,6 +1169,12 @@
           "bot": "週末去哪玩",
           "title": "11/7–11/8 週末推薦",
           "href": "https://penguin-yeh.github.io/weekend-fun/2026-11-07.html"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/02",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-02"
         }
       ]
     },
@@ -1177,16 +1183,16 @@
       "label": "2026-11-01（日）",
       "items": [
         {
-          "category": "洞察",
-          "bot": "Obsidian 大腦",
-          "title": "每日洞察 11/01",
-          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-01"
-        },
-        {
           "category": "X",
           "bot": "X 監控員",
           "title": "X 晚間整理（新增 13 則）",
           "href": "https://penguin-yeh.github.io/x-trends/?v=2026110121"
+        },
+        {
+          "category": "洞察",
+          "bot": "Obsidian 大腦",
+          "title": "每日洞察 11/01",
+          "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-01"
         }
       ]
     }
