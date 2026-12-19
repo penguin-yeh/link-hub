@@ -5,6 +5,12 @@
       "label": "2026-12-19（六）",
       "items": [
         {
+          "category": "X",
+          "bot": "X Researcher",
+          "title": "X 早報",
+          "href": "https://penguin-yeh.github.io/x-trends/?v=2026121909"
+        },
+        {
           "category": "省錢",
           "bot": "省錢情報",
           "title": "省錢情報（今天新增 5 則）",
