@@ -9,6 +9,13 @@
           "bot": "週末去哪玩",
           "title": "1/2–1/3 週末推薦",
           "href": "https://penguin-yeh.github.io/weekend-fun/2027-01-02.html"
+        },
+        {
+          "category": "週末",
+          "bot": "週末去哪玩",
+          "title": "12/26–12/27 週末推薦",
+          "href": "https://penguin-yeh.github.io/weekend-fun/2026-12-26.html",
+          "slot": "this-weekend"
         }
       ]
     },
