@@ -5,6 +5,12 @@
       "label": "2026-12-24（四）",
       "items": [
         {
+          "category": "省錢",
+          "bot": "省錢情報",
+          "title": "省錢情報（今天新增 3 則）",
+          "href": "https://penguin-yeh.github.io/savings/"
+        },
+        {
           "category": "週末",
           "bot": "週末去哪玩",
           "title": "1/2–1/3 週末推薦",
