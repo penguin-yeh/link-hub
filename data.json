@@ -1,6 +1,18 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "label": "2026-12-25（五）",
+      "items": [
+        {
+          "category": "省錢",
+          "bot": "省錢情報",
+          "title": "省錢情報（今天新增 3 則）",
+          "href": "https://penguin-yeh.github.io/savings/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "label": "2026-12-24（四）",
       "items": [
@@ -780,7 +792,9 @@
           "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-25"
         }
       ]
-    },
+    }
+  ],
+  "history": [
     {
       "date": "2026-11-24",
       "label": "2026-11-24（二）",
@@ -810,9 +824,7 @@
           "href": "https://penguin-yeh.github.io/daily-insights/#2026-11-24"
         }
       ]
-    }
-  ],
-  "history": [
+    },
     {
       "date": "2026-11-23",
       "label": "2026-11-23（一）",
