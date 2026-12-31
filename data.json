@@ -21,6 +21,12 @@
           "bot": "省錢情報",
           "title": "省錢情報（今天新增 3 則）",
           "href": "https://penguin-yeh.github.io/savings/"
+        },
+        {
+          "category": "週末",
+          "bot": "週末去哪玩",
+          "title": "1/9–1/10 週末推薦",
+          "href": "https://penguin-yeh.github.io/weekend-fun/2027-01-09.html"
         }
       ]
     },
